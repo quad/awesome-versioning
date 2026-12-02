@@ -66,6 +66,8 @@ _The author(s) or maintainer(s) of the following schemes **MAY** intend them for
 
 - [Lite Versioning (LiteVer)](https://litever.org/) <!-- 2026-10-19, bad61e2 --> - Two numbers, one question: will this break me?
 
+- [GameVer](https://git.chailotl.dev/Chai/gamever) <!-- 2025-12-14 --> - Based on SoloVer but designed for video games.
+
 ### Restricted Schemes
 
 _Programmers are warned that the author(s) or maintainer(s) of the following schemes **MAY NOT** intend them for general use._

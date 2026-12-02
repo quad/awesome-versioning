@@ -40,6 +40,8 @@ _The author(s) or maintainer(s) of the following schemes **MAY** intend them for
 
 - [Calendar Versioning (CalVer)](https://calver.org/) <!-- 2016-03-25, 52ae856 --> - A versioning convention based on your project's release calendar, instead of arbitrary numbers.
 
+- [Compatible Versioning (ComVer)](https://gitlab.com/staltz/comver) <!-- 2016-10-25, e983fdc --> - Is it backwards-compatible or not?
+
 - [0-based Versioning (ZeroVer)](https://0ver.org/) <!-- 2018-03-03, f268d52 --> - Your software's major version should never exceed the first and most important number in computing- zero.
 
 - [Romantic Versioning (RomVer)](https://github.com/romversioning/romver) <!-- 2019-04-18, 45e1751 --> - An attempt to extract 'versioning spec' from real-world usage of software versions (like in Node, Rails, PHP, jQuery, NPM, Linux Kernel).

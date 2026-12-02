@@ -62,6 +62,8 @@ _The author(s) or maintainer(s) of the following schemes **MAY** intend them for
 
 - [Pride Versioning](https://mastodon.online/@nikitonsky/113691789641950263) <!-- 2024-12-22 --> - Bump when you are proud (or ashamed).
 
+- [GameVer](https://git.chailotl.dev/Chai/gamever) <!-- 2025-12-14, 67658e0d9e --> - Based on SoloVer but designed for video games.
+
 - [Pace Versioning](https://pacever.org/) <!-- 2026-06-02, 880293f --> - Version your app by the pace each release travels at.
 
 - [Lite Versioning (LiteVer)](https://litever.org/) <!-- 2026-10-19, bad61e2 --> - Two numbers, one question: will this break me?

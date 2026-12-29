@@ -24,6 +24,8 @@ _Helpful programs to ease the hard task of assigning versions._
 
 - [zerv](https://github.com/wislertt/zerv) <!-- 2025-08-10, 0b7c755 --> - Generate a version for every build from any Git state, with SemVer, PEP 440, and CalVer output.
 
+- [npm Semver Range Checker](https://versiondude.net/semver-range-checker) <!-- 2026-08-07, 3429e01 --> - Test an npm range (`^`, `~`, `x`, `||`, hyphen) against the real published versions of a package and see the expanded bounds, the highest match and why pre-releases are excluded.
+
 - [relnote](https://github.com/loki-inu/relnote) <!-- 2026-08-16, c1015ee --> - Print the next SemVer tag from the Conventional Commits since the last tag (breaking → major, feat → minor, otherwise patch), with per-path and tag-prefix support for monorepos.
 
 ## Versioning Schemes
